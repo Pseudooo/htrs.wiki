@@ -152,7 +152,8 @@ Call a service
 ###### **Options:**
 
 * `-e`, `--environment <environment>` — Environment to call
-* `--path <path>` — Path to call for host
+* `-p`, `--path <path>` — Path to call for host
+* `-q`, `--query <query>` — Query string key=value pair
 
 
 
