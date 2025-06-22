@@ -14,7 +14,6 @@ This document contains the help content for the `htrs` command-line program.
 * [`htrs service environment list`↴](#htrs-service-environment-list)
 * [`htrs service environment remove`↴](#htrs-service-environment-remove)
 * [`htrs call`↴](#htrs-call)
-* [`htrs generate-markdown`↴](#htrs-generate-markdown)
 
 ## `htrs`
 
@@ -24,7 +23,6 @@ This document contains the help content for the `htrs` command-line program.
 
 * `service` — Service configuration commands
 * `call` — Call a service
-* `generate-markdown` — 
 
 
 
@@ -91,7 +89,7 @@ Service environment configuration commands
 
 * `add` — Add a new environment to a service
 * `list` — List all environments for service
-* `remove` — Remove a given environment from the service
+* `remove` — Remove an environment from the service
 
 
 
@@ -103,10 +101,10 @@ Add a new environment to a service
 
 ###### **Options:**
 
-* `--service-name <service name>` — Service name to configure
+* `--service-name <service name>` — Service to configure
 * `--name <environment name>` — Unique environment name to create
-* `--host <host>` — Hostname of the given service for the environment
-* `--default` — Determine if the created environment should be set as the default
+* `--host <host>` — Hostname of the for service in new environment
+* `--default` — Is the default environment for service
 
   Default value: `false`
 
@@ -128,7 +126,7 @@ List all environments for service
 
 ## `htrs service environment remove`
 
-Remove a given environment from the service
+Remove an environment from the service
 
 **Usage:** `htrs service environment remove --service-name <SERVICE_NAME> --environment-name <ENVIRONMENT_NAME>`
 
@@ -136,8 +134,8 @@ Remove a given environment from the service
 
 ###### **Options:**
 
-* `--service-name <SERVICE_NAME>` — Service name to remove environment from
-* `--environment-name <ENVIRONMENT_NAME>` — Environment name to remove
+* `--service-name <SERVICE_NAME>` — Service to remove environment from
+* `--environment-name <ENVIRONMENT_NAME>` — Environment to remove
 
 
 
@@ -151,14 +149,6 @@ Call a service
 
 * `--service <service name>` — Service to call
 * `-e`, `--environment <environment name>` — Environment to call
-
-
-
-## `htrs generate-markdown`
-
-**Usage:** `htrs generate-markdown`
-
-**Command Alias:** `gen`
 
 
 
