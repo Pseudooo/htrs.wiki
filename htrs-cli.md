@@ -143,12 +143,16 @@ Remove an environment from the service
 
 Call a service
 
-**Usage:** `htrs call [OPTIONS] --service <service name>`
+**Usage:** `htrs call [OPTIONS] <SERVICE>`
+
+###### **Arguments:**
+
+* `<SERVICE>`
 
 ###### **Options:**
 
-* `--service <service name>` — Service to call
-* `-e`, `--environment <environment name>` — Environment to call
+* `-e`, `--environment <environment>` — Environment to call
+* `--path <path>` — Path to call for host
 
 
 
