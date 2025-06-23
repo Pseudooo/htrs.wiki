@@ -154,7 +154,7 @@ Call a service
 * `-e`, `--environment <environment>` — Environment to call
 * `-p`, `--path <path>` — Path to call for host
 * `-q`, `--query <query>` — Query string key=value pair
-* `--headers <header>` — Header values as key=value pairs
+* `--header <header>` — Header values as key=value pairs
 
 
 
