@@ -155,6 +155,7 @@ Call a service
 * `-p`, `--path <path>` — Path to call for host
 * `-q`, `--query <query>` — Query string key=value pair
 * `--header <header>` — Header values as key=value pairs
+* `--method <method>` — The HTTP Method to use when making call, i.e. GET or POST
 
 
 
