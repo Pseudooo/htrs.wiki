@@ -192,14 +192,14 @@ List all environments for service
 
 Remove an environment from the service
 
-**Usage:** `htrs service environment remove --service-name <SERVICE_NAME> --environment-name <ENVIRONMENT_NAME>`
+**Usage:** `htrs service environment remove <SERVICE_NAME> <ENVIRONMENT_NAME>`
 
 **Command Alias:** `rm`
 
-###### **Options:**
+###### **Arguments:**
 
-* `--service-name <SERVICE_NAME>` — Service to remove environment from
-* `--environment-name <ENVIRONMENT_NAME>` — Environment to remove
+* `<SERVICE_NAME>` — Service to remove environment from
+* `<ENVIRONMENT_NAME>` — Environment to remove
 
 
 
