@@ -9,11 +9,19 @@ This document contains the help content for the `htrs` command-line program.
 * [`htrs service add`↴](#htrs-service-add)
 * [`htrs service remove`↴](#htrs-service-remove)
 * [`htrs service list`↴](#htrs-service-list)
+* [`htrs service config`↴](#htrs-service-config)
+* [`htrs service config header`↴](#htrs-service-config-header)
+* [`htrs service config header set`↴](#htrs-service-config-header-set)
+* [`htrs service config header clear`↴](#htrs-service-config-header-clear)
 * [`htrs service environment`↴](#htrs-service-environment)
 * [`htrs service environment add`↴](#htrs-service-environment-add)
 * [`htrs service environment list`↴](#htrs-service-environment-list)
 * [`htrs service environment remove`↴](#htrs-service-environment-remove)
 * [`htrs call`↴](#htrs-call)
+* [`htrs config`↴](#htrs-config)
+* [`htrs config header`↴](#htrs-config-header)
+* [`htrs config header set`↴](#htrs-config-header-set)
+* [`htrs config header clear`↴](#htrs-config-header-clear)
 
 ## `htrs`
 
@@ -23,6 +31,7 @@ This document contains the help content for the `htrs` command-line program.
 
 * `service` — Service configuration commands
 * `call` — Call a service
+* `config` — Global configuration
 
 
 
@@ -37,6 +46,7 @@ Service configuration commands
 * `add` — Create a new service
 * `remove` — Remove a service
 * `list` — List all services
+* `config` — Service configuration
 * `environment` — Service environment configuration commands
 
 
@@ -45,11 +55,11 @@ Service configuration commands
 
 Create a new service
 
-**Usage:** `htrs service add --name <name>`
+**Usage:** `htrs service add <name>`
 
-###### **Options:**
+###### **Arguments:**
 
-* `--name <name>` — Unique name of service to create
+* `<name>` — Unique name of service to create
 
 
 
@@ -74,6 +84,60 @@ List all services
 **Usage:** `htrs service list`
 
 **Command Alias:** `ls`
+
+
+
+## `htrs service config`
+
+Service configuration
+
+**Usage:** `htrs service config <service name> <COMMAND>`
+
+###### **Subcommands:**
+
+* `header` — Configure headers
+
+###### **Arguments:**
+
+* `<service name>` — Service name to configure
+
+
+
+## `htrs service config header`
+
+Configure headers
+
+**Usage:** `htrs service config header <COMMAND>`
+
+###### **Subcommands:**
+
+* `set` — Set a header value
+* `clear` — Clear a header value
+
+
+
+## `htrs service config header set`
+
+Set a header value
+
+**Usage:** `htrs service config header set <header> <header_value>`
+
+###### **Arguments:**
+
+* `<header>` — Header name
+* `<header_value>` — Header value
+
+
+
+## `htrs service config header clear`
+
+Clear a header value
+
+**Usage:** `htrs service config header clear <header>`
+
+###### **Arguments:**
+
+* `<header>` — Header name to clear
 
 
 
@@ -156,6 +220,56 @@ Call a service
 * `-q`, `--query <query>` — Query string key=value pair
 * `--header <header>` — Header values as key=value pairs
 * `--method <method>` — The HTTP Method to use when making call, i.e. GET or POST
+
+
+
+## `htrs config`
+
+Global configuration
+
+**Usage:** `htrs config <COMMAND>`
+
+###### **Subcommands:**
+
+* `header` — Configure headers
+
+
+
+## `htrs config header`
+
+Configure headers
+
+**Usage:** `htrs config header <COMMAND>`
+
+###### **Subcommands:**
+
+* `set` — Set a header value
+* `clear` — Clear a header value
+
+
+
+## `htrs config header set`
+
+Set a header value
+
+**Usage:** `htrs config header set <header> <header_value>`
+
+###### **Arguments:**
+
+* `<header>` — Header name
+* `<header_value>` — Header value
+
+
+
+## `htrs config header clear`
+
+Clear a header value
+
+**Usage:** `htrs config header clear <header>`
+
+###### **Arguments:**
+
+* `<header>` — Header name to clear
 
 
 
