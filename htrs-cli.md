@@ -161,14 +161,17 @@ Service environment configuration commands
 
 Add a new environment to a service
 
-**Usage:** `htrs service environment add [OPTIONS] --service-name <service name> --name <environment name> --host <host>`
+**Usage:** `htrs service environment add [OPTIONS] <service name> <environment name> <host>`
+
+###### **Arguments:**
+
+* `<service name>` — Service to configure
+* `<environment name>` — Unique environment name to create
+* `<host>` — Hostname of the for service in new environment
 
 ###### **Options:**
 
-* `--service-name <service name>` — Service to configure
-* `--name <environment name>` — Unique environment name to create
-* `--host <host>` — Hostname of the for service in new environment
-* `--default` — Is the default environment for service
+* `-d`, `--default` — Is the default environment for service
 
   Default value: `false`
 
@@ -220,6 +223,11 @@ Call a service
 * `-q`, `--query <query>` — Query string key=value pair
 * `--header <header>` — Header values as key=value pairs
 * `--method <method>` — The HTTP Method to use when making call, i.e. GET or POST
+* `--hide-url` — Hide the requested url
+* `--hide-request-headers` — Hide the request headers
+* `--hide-response-status` — Hide the response status code
+* `--hide-response-headers` — Hide the response headers
+* `--hide-response-body` — Hide the response body
 
 
 
